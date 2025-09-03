@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techno Store</title>
+    <link rel="stylesheet" href="EstilosPaginaP.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+/>
+
+</head>
+<body>
+    <header class="Menu-Inicio">
+        <img class="Logo" src="Imagenes/plantilla-logotipo-degradado-tienda-tecnologia_269830-349.avif" alt="Logo">
+        
+        <div class="Container-menu">
+            <h2>BIENVENIDOS</h2>
+        </div>
+    
+        <div class="Search-Bar">
+            <input id="barra-busqueda" type="text" placeholder="Buscar productos...">
+            <button id="btn-buscar">🔍</button>
+        </div>
+    
+        <div class="User-Actions" style="display: flex; align-items: center; gap: 15px;">
+            <button id="btn-login" class="btn-login" style="display: block;">Login</button>
+            <button id="btn-signin" class="btn-signin">Sign In</button>
+            <button id="btn-logout" class="btn-logout" style="display:none;">Cerrar sesión</button>
+    
+           
+            <div id="carrito-icono" style="position: relative; cursor: pointer; font-size: 28px; color: #333;">
+                <i class="bi bi-cart"></i>
+                
+            </div>
+        </div>
+    </header>
+    <div class="Titulo"><h1>¡¡ARTICULOS EN PROMOCIÓN!!</h1></div>
+<div class="Cuerpo">
+    <div class="promociones">
+        <li class="producto" data-nombre="DIADEMAS LOGITECH G733" data-precio="150">
+            <div class="producto-nombre diademas-name">DIADEMAS LOGITECH G733</div>
+            <img src="Imagenes/Diademas.webp" alt="Diademas" class="agregarCarrito">
+        </li>
+
+        <li class="producto" data-nombre="MONITOR LG 4K" data-precio="300">
+            <div class="producto-nombre monitor-name">MONITOR LG 4K</div>
+            <img src="Imagenes/Monitor.avif" alt="Monitor" class="agregarCarrito">
+        </li>
+
+        <li class="producto" data-nombre="MOUSE GS 203" data-precio="50">
+            <div class="producto-nombre mouse-gs">MOUSE GS 203</div>
+            <img src="Imagenes/Mouse gs 203.png" alt="Mouse" class="agregarCarrito">
+        </li>
+
+        <li class="producto" data-nombre="MICRÓFONO RAZER" data-precio="120">
+            <div class="producto-nombre microfono-razer">MICRÓFONO RAZER</div>
+            <img src="Imagenes/Microfono razer.png" alt="Microfono" class="agregarCarrito">
+        </li>
+    </div>
+</div>
+
+    <div class="categorias">
+        <h2>CATEGORIAS</h2>
+    </div>
+    <section class="cartas">
+        <div class="carta">
+            <h3>Celulares</h3>
+            <img src="ImagenesCelulares/Iphone16.png" alt="">
+            <p>Explora nuestra gama de celulares de última generación.</p>
+            <button onclick="window.location.href='CelularesYaccesorios.html'">Ver productos</button>
+        </div>
+        <div class="carta">
+            <h3>Computadores</h3>
+            <img src="computadores/Computador2.webp" alt="">
+            <p>Encuentra computadores potentes para todas tus necesidades.</p>
+            <button onclick="window.location.href='ComputadoresYLaptops.html'">Ver productos</button>
+        </div>
+        <div class="carta">
+            <h3>Hogar Inteligente</h3>
+            <img src="Hogarinteligente/BombillaBluetooh.jpg" alt="">
+            <p>Transforma tu hogar con tecnología inteligente.</p>
+            <button onclick="window.location.href='HogarInteligente.html'">Ver productos</button>
+        </div>
+        <div class="carta">
+            <h3>Setup</h3>
+            <img src="SetUp/MandoGaming.webp" alt="">
+            <p>Mejora tu espacio de trabajo con nuestros Productos Personalizados.</p>
+            <button onclick="window.location.href='MejoraTuSetup.html'">Ver productos</button>
+        </div>
+    </section>
+    <section class="sobre-nosotros">
+        <div class="contenido-nosotros">
+          <div class="texto-nosotros">
+            <h2>Sobre Nosotros</h2>
+            <p>
+              En <strong>TechStore</strong>, somos apasionados por la tecnología y estamos comprometidos en ofrecerte los productos más innovadores y de alta calidad.
+            </p>
+            <p>
+              Nuestra misión es acercarte la tecnología que transforma tu vida con un servicio excepcional, precios competitivos y atención personalizada.
+            </p>
+            <p>
+              Creemos en la innovación constante, la confianza, y la responsabilidad social y ambiental para aportar un impacto positivo en nuestra comunidad.
+            </p>
+            <button onclick="window.location.href='nosotros.html'">Conoce más</button>
+          </div>
+          <div class="imagen-nosotros">
+            <img src="Imagenes/nosotros-tecnologia.png" alt="Equipo TechStore">
+          </div>
+        </div>
+      </section>
+      
+    
+    <footer class="Footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>TechStore</h3>
+                <p>Tu tienda de tecnología con los mejores precios y productos innovadores. Envíos a todo el país.</p>
+                <p>📍 Ubicación: Ciudad Tecnológica, Sector 4</p>
+                <p>📞 Contacto: +123 456 7890</p>
+            </div>
+    
+            <div class="footer-social">
+                <h3>Síguenos</h3>
+                <a href="https://www.instagram.com" target="_blank"><img src="Imagenes/descarga.jpeg" alt="Instagram"></a>
+                <a href="https://www.facebook.com" target="_blank"><img src="Imagenes/logotipo-redes-sociales-color-azul-vectorial_1080184-225.avif" alt="Facebook"></a>
+                <a href="https://www.twitter.com" target="_blank"><img src="Imagenes/Twitter_X.png" alt="X"></a>
+            </div>
+        </div>
+    
+        <div class="footer-bottom">
+            <p>&copy; 2025 TechStore | Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <div id="welcomeModal" class="modal">
+        <div class="modal-content">
+          <img src="Imagenes/plantilla-logotipo-degradado-tienda-tecnologia_269830-349.avif" alt="Logo Techno Store" class="modal-logo">
+          <h2 id="welcomeMessage"></h2>
+          <button id="closeModalBtn">Cerrar</button>
+        </div>
+      </div>
+      <div id="modalCarrito" class="modal" style="display:none;">
+        <div class="modal-content" style="max-width: 600px; margin: 10% auto; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.3);">
+          <h2>Carrito de compras</h2>
+          <table style="width: 100%; border-collapse: collapse; margin-bottom: 15px;">
+            <thead>
+              <tr style="background: #f0f0f0;">
+                <th style="padding: 8px; border: 1px solid #ddd; text-align:left;">Producto</th>
+                <th style="padding: 8px; border: 1px solid #ddd; text-align:left;">Precio</th>
+                <th style="padding: 8px; border: 1px solid #ddd; text-align:left;">Cantidad</th>
+                <th style="padding: 8px; border: 1px solid #ddd; text-align:left;">Subtotal</th>
+              </tr>
+            </thead>
+            <tbody id="carritoItems"></tbody>
+          </table>
+          <h3 id="totalCarrito">Total: $0.00</h3>
+          <div style="display:flex; justify-content:flex-end; gap:10px;">
+            <button id="btnPagar" style="background:#28a745; color:#fff; border:none; padding:8px 16px; border-radius:4px; cursor:pointer;">Pagar</button>
+            <button id="btnVaciar" style="background:#dc3545; color:#fff; border:none; padding:8px 16px; border-radius:4px; cursor:pointer;">Vaciar carrito</button>
+            <button id="btnCerrar" style="background:#6c757d; color:#fff; border:none; padding:8px 16px; border-radius:4px; cursor:pointer;">Cerrar</button>
+          </div>
+        </div>
+      </div>
+    
+    <script src="funciones.js">
+      
+    </script>
+</body>
+</html>

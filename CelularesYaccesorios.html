@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celulares y Accesorios - Techno Store</title>
+    <link rel="stylesheet" href="celulares.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="Menu-Inicio">
+        <img class="Logo" src="Imagenes/plantilla-logotipo-degradado-tienda-tecnologia_269830-349.avif" alt="Logo">
+        <div class="Container-menu">
+            <h2>Celulares y Accesorios</h2>
+        </div>
+        <div id="barra-busqueda" class="Search-Bar">
+            <input type="text" placeholder="Buscar productos...">
+            <button id="btn-buscar">🔍</button>
+        </div>
+        <div class="menu-hamburguesa" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
+        <nav class="categorias-desplegable" id="menuCategorias">
+            
+            <a href="ComputadoresYLaptops.html">Computadores</a>
+            <a href="HogarInteligente.html">Hogar Inteligente</a>
+            <a href="MejoraTuSetup.html">Setup</a>
+        </nav>
+    </header>
+
+    <main id="CelularesYaccesorios" class="Cuerpo">
+        <div class="productos-grid">
+            <div class="producto">
+                <div class="producto-nombre">iPhone 15 Pro Max</div>
+                <div class="producto-precio">$1,299</div>
+                <img src="ImagenesCelulares/Iphone15ProMax.jpg" alt="iPhone 15 Pro">
+                <div class="producto-botones">
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-anadir-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="producto">
+                <div class="producto-nombre">Samsung Galaxy A06</div>
+                <div class="producto-precio">$199</div>
+                <img src="ImagenesCelulares/SamsungGalaxyA06.webp" alt="Samsung Galaxy S23">
+                <div class="producto-botones">
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-anadir-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="producto">
+                <div class="producto-nombre">Xiaomi Redmi Note A3</div>
+                <div class="producto-precio">$180</div>
+                <img src="ImagenesCelulares/CelularXiaomiRedmiA3.webp" alt="Xiaomi Redmi Note 13">
+                <div class="producto-botones">
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-anadir-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="producto">
+                <div class="producto-nombre">Iphone 16</div>
+                <div class="producto-precio">$1,399</div>
+                <img src="ImagenesCelulares/Iphone16.png" alt="Huawei P60 Pro">
+                <div class="producto-botones">
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-anadir-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="producto">
+                <div class="producto-nombre">Cargador Inalámbrico</div>
+                <div class="producto-precio">$25</div>
+                <img src="ImagenesCelulares/CargadorInalambrico.jpg" alt="Cargador Inalámbrico">
+                <div class="producto-botones">
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-anadir-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="producto">
+                <div class="producto-nombre">Audífonos Bluetooth</div>
+                <div class="producto-precio">$45</div>
+                <img src="ImagenesCelulares/AuricularesCelular.jpg" alt="Audífonos Bluetooth">
+                <div class="producto-botones">
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-anadir-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="producto">
+                <div class="producto-nombre">Soporte de Celular para Auto</div>
+                <div class="producto-precio">$20</div>
+                <img src="ImagenesCelulares/BaseCelular.webp" alt="Soporte de Celular para Auto">
+                <div class="producto-botones">
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-anadir-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="producto">
+                <div class="producto-nombre">Cargador Iphone</div>
+                <div class="producto-precio">$30</div>
+                <img src="ImagenesCelulares/CargadorIphone.png" alt="Smartwatch Huawei">
+                <div class="producto-botones">
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-anadir-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 40px;">
+            <button onclick="window.location.href='PaginaPrincipal.html'" style="padding: 10px 20px; font-size: 16px;">← Volver a la página principal</button>
+        </div>
+    </main>
+    
+    
+
+    <footer class="Footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>TechStore</h3>
+                <p>Tu tienda de tecnología con los mejores precios y productos innovadores.</p>
+                <p>📍 Ciudad Tecnológica, Sector 4</p>
+                <p>📞 +123 456 7890</p>
+            </div>
+            <div class="footer-social">
+                <h3>Síguenos</h3>
+                <a href="https://www.instagram.com" target="_blank"><img src="Imagenes/descarga.jpeg" alt="Instagram"></a>
+                <a href="https://www.facebook.com" target="_blank"><img src="Imagenes/logotipo-redes-sociales-color-azul-vectorial_1080184-225.avif" alt="Facebook"></a>
+                <a href="https://www.twitter.com" target="_blank"><img src="Imagenes/Twitter_X.png" alt="X"></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 TechStore | Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="funciones.js"></script>
+</body>
+</html>

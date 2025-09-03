@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Techno Store</title>
+    <link rel="stylesheet" href="Signin.css">
+</head>
+<body>
+    <header class="Menu-Inicio">
+        <img class="Logo" src="Imagenes/plantilla-logotipo-degradado-tienda-tecnologia_269830-349.avif" alt="Logo">
+        
+        <div class="Container-menu">
+            <h2>REGISTRARSE</h2>
+        </div>
+
+        <div class="User-Actions">
+            <button class="btn-login" onclick="window.location.href='PaginaLogin.html'">Login</button>
+        </div>
+    </header>
+
+    <main class="register-container">
+        <div class="register-card">
+            <h2>Crear cuenta</h2>
+            <form id="registerForm">
+                <input type="text" id="nombre-completo" placeholder="Nombre completo" required>
+                <input type="email" id="correo" placeholder="Correo electrónico" required>
+                <input type="text" id="reg-username" placeholder="Nombre de usuario" required>
+                <input type="password" id="reg-password" placeholder="Contraseña" required>
+                <input type="password" id="confirm-password" placeholder="Confirmar contraseña" required>
+                <button type="submit">Registrarse</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="Footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>TechStore</h3>
+                <p>Tu tienda de tecnología con los mejores precios y productos innovadores. Envíos a todo el país.</p>
+                <p>📍 Ubicación: Ciudad Tecnológica, Sector 4</p>
+                <p>📞 Contacto: +123 456 7890</p>
+            </div>
+
+            <div class="footer-social">
+                <h3>Síguenos</h3>
+                <a href="https://www.instagram.com" target="_blank"><img src="Imagenes/descarga.jpeg" alt="Instagram"></a>
+                <a href="https://www.facebook.com" target="_blank"><img src="Imagenes/logotipo-redes-sociales-color-azul-vectorial_1080184-225.avif" alt="Facebook"></a>
+                <a href="https://www.twitter.com" target="_blank"><img src="Imagenes/Twitter_X.png" alt="X"></a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 TechStore | Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="funciones.js"></script>
+</body>
+</html>
